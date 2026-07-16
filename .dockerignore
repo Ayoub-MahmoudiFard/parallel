@@ -1,0 +1,17 @@
+# پایتون
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+env/
+env-parallel/  # نام پوشه محیط مجازی شما در تصویر
+
+# داکر
+Dockerfile
+.dockerignore
+
+# سیستم عامل و IDE
+.DS_Store
+.vscode/
+.idea/

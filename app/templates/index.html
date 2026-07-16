@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<title>فرم پروژه پردازش موازی</title>
+
+<link rel="stylesheet" href="{{ url_for('static', path='css/bootstrap.min.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', path='css/style.css') }}">
+
+<script src="{{ url_for('static', path='js/jquery.min.js') }}"></script>
+<script src="{{ url_for('static', path='js/script.js') }}"></script>
+<script src="{{ url_for('static', path='js/bootstrap.min.js') }}"></script>
+
+</head>
+
+<body>
+
+    <div class="parallel-box">
+        <div class="form-side">
+            <div class="form-container">
+
+                <div id="alertMSG"></div>
+
+                <div class="input-box">
+                    <label>روش</label>
+                    <select id="method" name="method" class="form-control">
+                        <option value=""> __ انتخاب روش __</option>
+                        <option value="thread">Thread-Based Parallelism</option>
+                        <option value="process">Process-Based Parallelism</option>
+                    </select>
+                </div>
+
+                <div class="input-box">
+                    <label>ابزار همرمانی</label>
+                    <select id="tools" name="tools" class="form-control">
+                        <option value=""> __ انتخاب ابزار __</option>
+                    </select>
+                </div>
+
+                <div class="input-box">
+                    <label>شماره سناریو</label>
+                    <select id="scenario" name="scenario" class="form-control">
+                        <option value="1">سناریو اول</option>
+                        <option value="2">سناریو دوم</option>
+                        <option value="3">سناریو سوم</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="button" id="run-algoritm">ارسال</button>
+
+            </div>
+        </div>
+        <div class="img-side">
+            <div class="side-content">
+                <h2>پروژه پایانی درس پردازش موازی</h2>
+                <h3>دانشجو: ایوب محمودی فرد</h3>
+                <h3>استاد: دکتر آرمین رشنو</h3>
+            </div>
+        </div>
+    </div>
+
+<button type="button" id="senario-modal-btn" class="btn btn-info btn-lg" data-toggle="modal" data-target="#senario-result">Open Modal</button>
+<!-- Modal -->
+<div id="senario-result" class="modal fade" role="dialog">
+    <div class="modal-dialog">
+
+        <!-- Modal content-->
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal">&times;</button>
+                <h4 class="modal-title">خروجی سناریو</h4>
+            </div>
+            <div class="modal-body row">
+                
+                <div class="col-lg-7 col-md-7 col-sm-7 col-xs-12">
+                    <div class="panel panel-primary">
+                        <div class="panel-heading">توضیحات</div>
+                            <div class="panel-body" id="result-document">
+                            </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-5 col-md-5 col-sm-5 col-xs-12" id="result-output">
+
+                    <div class="panel panel-success">
+                        <div class="panel-heading">نتایج</div>
+                        <div class="panel-body">
+
+                            <h4><b>روش محاسبات:</b> <span id="method-name"></span></h4>
+                            <h5><b>ابزار همزمانی:</b> <span id="tools-name"></span></h5>
+                            <h5><b>نام سناریو:</b> <span id="cenario-name"></span></h5>
+                            <h5><b>مدت زمان اجرا:</b> <span id="execute-time"></span></h5>
+                            <hr />
+                            <p id="execute-result"></p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-default" data-dismiss="modal">بستن</button>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>

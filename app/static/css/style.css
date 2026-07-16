@@ -1,0 +1,149 @@
+
+
+@font-face {
+	font-family: IRANSans;
+	/*font-style: bold;*/
+	font-weight: normal;
+	src:url('../fonts/iransans/IRANSansWeb(FaNum.html).eot');
+	src:url('../fonts/iransans/IRANSansWeb(FaNum.html).eot?#iefix') format('embedded-opentype'),  /* IE6-8 */
+		url('../fonts/iransans/IRANSansWeb(FaNum).woff') format('woff'),  /* FF3.6+, IE9, Chrome6+, Saf5.1+*/
+		url('../fonts/iransans/IRANSansWeb(FaNum).ttf') format('truetype');
+
+	font-display: swap;
+}
+
+* {
+    line-height: 2;
+}
+body {
+    font-family: "IRANSans";
+    margin: 0;
+}
+
+.form-container {
+    margin: auto;
+    background: #ffffffdd;
+    backdrop-filter: blur(10px);
+    padding: 35px 40px;
+    width: 420px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    text-align: center;
+}
+
+.form-container h2 {
+    margin: 0 0 15px 0;
+    font-size: 20px;
+    font-weight: 600;
+    color: #1f2d3d;
+}
+
+.form-container h3 {
+    margin-top: -5px;
+    margin-bottom: 25px;
+    font-size: 16px;
+    font-weight: 400;
+    color: #33475b;
+}
+
+.input-box {
+    margin-bottom: 18px;
+    text-align: right;
+}
+
+label {
+    font-size: 14px;
+    color: #34495e;
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 500;
+}
+
+
+input:focus {
+    border-color: #4c6ef5;
+    outline: none;
+    box-shadow: 0 0 8px rgba(76, 110, 245, 0.4);
+}
+
+.button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    background: #4c6ef5;
+    border: none;
+    border-radius: 12px;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: 600;
+}
+
+.button:hover {
+    background: #3b5bdb;
+    transform: translateY(-2px);
+}
+
+.parallel-box {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.parallel-box .form-side, .parallel-box .img-side {
+    flex: 1;
+    margin: auto;
+    text-align: center;
+}
+.parallel-box .img-side {
+    height: 100vh;
+    position: relative;
+    background: url(../img/img-side.webp);
+    background-size: cover;
+    background-position: center;
+}
+.parallel-box .img-side .side-content {
+    top: 20%;
+    left: 50%;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    padding: 15px;
+    border-radius: 13px;
+    color: #ffffff;
+    backdrop-filter: blur(1px);
+    background: #31708fd1;
+    text-shadow: 1px 3px black;
+}
+
+.close {
+    float: left;
+}
+
+.modal-dialog {
+    width: 75vw;
+}
+
+#result-document img {
+    display: block;
+    margin: 20px auto;
+}
+#result-document .loading {
+    text-align: center;
+}
+#senario-modal-btn {
+    display: none;
+}
+#result-document {
+    max-height: 430px;
+    overflow-y: auto;
+}
+#execute-result {
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+#result-output span {
+    color: #1e9080;
+    font-weight: 600;
+}
